@@ -1,0 +1,6 @@
+SEVERITY = {
+    4624: "INFORMATIONAL",
+    4625: "HIGH",
+    4672: "HIGH",
+    4720: "MEDIUM"
+}

@@ -1,0 +1,101 @@
+Timestamp,ComputerName,EventID,EventName,Username,SourceIPAddress,Category,Task,Keywords,Description
+2026-07-08 09:00:00,HR-PC-01,4624,Successful Logon,john,10.6.4.18,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:01:15,FIN-PC-02,4624,Successful Logon,sarah,10.6.4.11,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:02:30,HR-PC-01,4624,Successful Logon,admin,10.6.4.25,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:03:45,HR-PC-01,4624,Successful Logon,michael,10.6.4.20,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:05:00,HR-PC-01,4624,Successful Logon,john,10.6.4.10,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:06:15,FIN-PC-02,4624,Successful Logon,sarah,10.6.4.25,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:07:30,IT-PC-05,4624,Successful Logon,john,10.6.4.25,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:08:45,FIN-PC-02,4624,Successful Logon,admin,10.6.4.25,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:10:00,DC-01,4624,Successful Logon,sarah,10.6.4.20,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:11:15,IT-PC-05,4624,Successful Logon,alex,10.6.4.10,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:12:30,FIN-PC-02,4624,Successful Logon,admin,10.6.4.20,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:13:45,ENG-PC-03,4624,Successful Logon,alex,10.6.4.11,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:15:00,FIN-PC-02,4624,Successful Logon,alex,10.6.4.10,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:16:15,HR-PC-01,4624,Successful Logon,emma,10.6.4.10,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:17:30,ENG-PC-03,4624,Successful Logon,alex,10.6.4.25,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:18:45,ENG-PC-03,4624,Successful Logon,john,10.6.4.20,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:20:00,IT-PC-05,4624,Successful Logon,john,10.6.4.20,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:20:00,HR-PC-01,4625,Failed Logon,admin,192.168.1.100,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:20:08,HR-PC-01,4625,Failed Logon,admin,192.168.1.100,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:20:16,HR-PC-01,4625,Failed Logon,admin,192.168.1.100,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:20:24,HR-PC-01,4625,Failed Logon,admin,192.168.1.100,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:20:32,HR-PC-01,4625,Failed Logon,admin,192.168.1.100,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:21:15,HR-PC-01,4624,Successful Logon,michael,10.6.4.18,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:22:30,IT-PC-05,4624,Successful Logon,alex,10.6.4.25,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:23:45,FIN-PC-02,4624,Successful Logon,admin,10.6.4.10,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:25:00,HR-PC-01,4624,Successful Logon,admin,10.6.4.11,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:26:15,ENG-PC-03,4624,Successful Logon,john,10.6.4.11,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:27:30,HR-PC-01,4624,Successful Logon,emma,10.6.4.18,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:28:45,DC-01,4624,Successful Logon,admin,10.6.4.18,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:30:00,FIN-PC-02,4624,Successful Logon,alex,10.6.4.18,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:30:00,HR-PC-01,4625,Failed Logon,admin,172.16.5.22,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:30:08,HR-PC-01,4625,Failed Logon,admin,172.16.5.22,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:30:16,HR-PC-01,4625,Failed Logon,admin,172.16.5.22,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:30:24,HR-PC-01,4625,Failed Logon,admin,172.16.5.22,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:30:32,HR-PC-01,4625,Failed Logon,admin,172.16.5.22,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:31:15,FIN-PC-02,4624,Successful Logon,admin,10.6.4.18,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:32:30,HR-PC-01,4624,Successful Logon,michael,10.6.4.11,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:33:45,IT-PC-05,4624,Successful Logon,admin,10.6.4.11,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:35:00,FIN-PC-02,4624,Successful Logon,emma,10.6.4.20,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:36:15,ENG-PC-03,4624,Successful Logon,admin,10.6.4.25,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:37:30,FIN-PC-02,4624,Successful Logon,admin,10.6.4.18,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:38:45,HR-PC-01,4624,Successful Logon,sarah,10.6.4.10,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:40:00,ENG-PC-03,4624,Successful Logon,emma,10.6.4.18,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:40:00,HR-PC-01,4625,Failed Logon,admin,203.0.113.50,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:40:08,HR-PC-01,4625,Failed Logon,admin,203.0.113.50,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:40:16,HR-PC-01,4625,Failed Logon,admin,203.0.113.50,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:40:24,HR-PC-01,4625,Failed Logon,admin,203.0.113.50,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:40:32,HR-PC-01,4625,Failed Logon,admin,203.0.113.50,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:41:15,HR-PC-01,4624,Successful Logon,sarah,10.6.4.25,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:42:30,ENG-PC-03,4624,Successful Logon,sarah,10.6.4.20,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:43:45,DC-01,4624,Successful Logon,admin,10.6.4.20,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:45:00,FIN-PC-02,4624,Successful Logon,alex,10.6.4.11,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:46:15,FIN-PC-02,4624,Successful Logon,admin,10.6.4.25,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:47:30,IT-PC-05,4624,Successful Logon,alex,10.6.4.25,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:48:45,DC-01,4624,Successful Logon,michael,10.6.4.20,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:50:00,ENG-PC-03,4624,Successful Logon,sarah,10.6.4.11,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:51:15,IT-PC-05,4624,Successful Logon,emma,10.6.4.10,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:52:30,HR-PC-01,4624,Successful Logon,john,10.6.4.11,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:53:45,FIN-PC-02,4624,Successful Logon,admin,10.6.4.20,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:55:00,IT-PC-05,4624,Successful Logon,john,10.6.4.20,Logon,Logon Success,Audit Success,An account successfully logged on.
+2026-07-08 09:55:00,DC-01,4625,Failed Logon,michael,10.6.4.20,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:56:30,IT-PC-05,4625,Failed Logon,alex,10.6.4.25,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:58:00,HR-PC-01,4625,Failed Logon,admin,10.6.4.10,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 09:59:30,IT-PC-05,4625,Failed Logon,alex,10.6.4.18,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 10:01:00,HR-PC-01,4625,Failed Logon,alex,10.6.4.20,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 10:02:30,FIN-PC-02,4625,Failed Logon,emma,10.6.4.10,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 10:04:00,ENG-PC-03,4625,Failed Logon,michael,10.6.4.11,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 10:05:30,IT-PC-05,4625,Failed Logon,john,10.6.4.18,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 10:07:00,IT-PC-05,4625,Failed Logon,michael,10.6.4.11,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 10:08:30,FIN-PC-02,4625,Failed Logon,alex,10.6.4.11,Logon,Logon Failure,Audit Failure,An account failed to log on.
+2026-07-08 10:10:00,DC-01,4672,Special Privileges Assigned,administrator,10.6.4.2,Privilege Use,Privilege Assigned,Audit Success,Special privileges assigned to new logon.
+2026-07-08 10:12:00,DC-01,4672,Special Privileges Assigned,administrator,10.6.4.2,Privilege Use,Privilege Assigned,Audit Success,Special privileges assigned to new logon.
+2026-07-08 10:14:00,DC-01,4672,Special Privileges Assigned,administrator,10.6.4.2,Privilege Use,Privilege Assigned,Audit Success,Special privileges assigned to new logon.
+2026-07-08 10:16:00,DC-01,4672,Special Privileges Assigned,administrator,10.6.4.2,Privilege Use,Privilege Assigned,Audit Success,Special privileges assigned to new logon.
+2026-07-08 10:18:00,DC-01,4672,Special Privileges Assigned,administrator,10.6.4.2,Privilege Use,Privilege Assigned,Audit Success,Special privileges assigned to new logon.
+2026-07-08 10:20:00,DC-01,4672,Special Privileges Assigned,administrator,10.6.4.2,Privilege Use,Privilege Assigned,Audit Success,Special privileges assigned to new logon.
+2026-07-08 10:22:00,DC-01,4672,Special Privileges Assigned,administrator,10.6.4.2,Privilege Use,Privilege Assigned,Audit Success,Special privileges assigned to new logon.
+2026-07-08 10:24:00,DC-01,4672,Special Privileges Assigned,administrator,10.6.4.2,Privilege Use,Privilege Assigned,Audit Success,Special privileges assigned to new logon.
+2026-07-08 10:26:00,DC-01,4672,Special Privileges Assigned,administrator,10.6.4.2,Privilege Use,Privilege Assigned,Audit Success,Special privileges assigned to new logon.
+2026-07-08 10:28:00,DC-01,4672,Special Privileges Assigned,administrator,10.6.4.2,Privilege Use,Privilege Assigned,Audit Success,Special privileges assigned to new logon.
+2026-07-08 10:30:00,DC-01,4720,User Account Created,temp_user1,10.6.4.5,Account Management,User Account Created,Audit Success,A user account was created.
+2026-07-08 10:33:00,DC-01,4720,User Account Created,temp_user2,10.6.4.5,Account Management,User Account Created,Audit Success,A user account was created.
+2026-07-08 10:36:00,DC-01,4720,User Account Created,temp_user3,10.6.4.5,Account Management,User Account Created,Audit Success,A user account was created.
+2026-07-08 10:39:00,DC-01,4720,User Account Created,temp_user4,10.6.4.5,Account Management,User Account Created,Audit Success,A user account was created.
+2026-07-08 10:42:00,DC-01,4720,User Account Created,temp_user5,10.6.4.5,Account Management,User Account Created,Audit Success,A user account was created.
+2026-07-08 10:50:00,IT-PC-05,4634,Logoff,michael,10.6.4.10,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 10:51:00,IT-PC-05,4634,Logoff,alex,10.6.4.20,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 10:52:00,HR-PC-01,4634,Logoff,john,10.6.4.18,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 10:53:00,ENG-PC-03,4634,Logoff,sarah,10.6.4.10,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 10:54:00,FIN-PC-02,4634,Logoff,michael,10.6.4.10,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 10:55:00,HR-PC-01,4634,Logoff,admin,10.6.4.20,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 10:56:00,HR-PC-01,4634,Logoff,michael,10.6.4.11,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 10:57:00,FIN-PC-02,4634,Logoff,admin,10.6.4.20,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 10:58:00,IT-PC-05,4634,Logoff,sarah,10.6.4.18,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 10:59:00,IT-PC-05,4634,Logoff,michael,10.6.4.20,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 11:00:00,FIN-PC-02,4634,Logoff,michael,10.6.4.11,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 11:01:00,ENG-PC-03,4634,Logoff,emma,10.6.4.18,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 11:02:00,DC-01,4634,Logoff,michael,10.6.4.20,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 11:03:00,HR-PC-01,4634,Logoff,sarah,10.6.4.11,Logon,Logoff,Audit Success,An account was logged off.
+2026-07-08 11:04:00,HR-PC-01,4634,Logoff,alex,10.6.4.10,Logon,Logoff,Audit Success,An account was logged off.

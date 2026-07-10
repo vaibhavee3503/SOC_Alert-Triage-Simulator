@@ -1,0 +1,20 @@
+
+=============================
+SOC INCIDENT REPORT
+=============================
+
+Incident ID : 3
+
+Attack Type : Privileged Logon
+Severity    : HIGH
+Source IP   : 10.6.4.2
+Attempts    : 1
+
+Recommended Initial Response
+----------------------------
+1. Block the source IP
+2. Reset affected account password
+3. Check for successful logins
+4. Escalate to SOC Team
+
+=============================

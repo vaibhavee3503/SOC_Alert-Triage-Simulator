@@ -1,0 +1,20 @@
+
+=============================
+SOC INCIDENT REPORT
+=============================
+
+Incident ID : 1
+
+Attack Type : Brute Force
+Severity    : HIGH
+Source IP   : 192.168.1.100
+Attempts    : 5
+
+Recommended Initial Response
+----------------------------
+1. Block the source IP
+2. Reset affected account password
+3. Check for successful logins
+4. Escalate to SOC Team
+
+=============================
